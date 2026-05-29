@@ -1,0 +1,4 @@
+C:\Users\486568624\Downloads\classe abstrata\obj\Debug\net8.0\classe abstrata.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Downloads\classe abstrata\obj\Debug\net8.0\classe abstrata.AssemblyInfoInputs.cache
+C:\Users\486568624\Downloads\classe abstrata\obj\Debug\net8.0\classe abstrata.AssemblyInfo.cs
+C:\Users\486568624\Downloads\classe abstrata\obj\Debug\net8.0\classe abstrata.csproj.CoreCompileInputs.cache

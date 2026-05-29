@@ -1,0 +1,80 @@
+
+interface IRelatorio
+{
+    void ExibirRelatorio();
+}
+
+abstract class Funcionario
+{
+    public string Nome { get; set; }
+    public double SalarioBase { get; set; }
+
+    public abstract double CalcularSalario();
+}
+
+class Gerente : Funcionario, IRelatorio
+{
+    public override double CalcularSalario()
+    {
+        return SalarioBase * 1.20;
+    }
+
+    public void ExibirRelatorio()
+    {
+        Console.WriteLine($"Gerente: {Nome} | Salário: {CalcularSalario()}");
+    }
+}
+
+class Desenvolvedor : Funcionario, IRelatorio
+{
+    public override double CalcularSalario()
+    {
+        return SalarioBase * 1.10;
+    }
+
+    public void ExibirRelatorio()
+    {
+        Console.WriteLine($"Dev: {Nome} | Salário: {CalcularSalario()}");
+    }
+}
+
+class Estagiario : Funcionario, IRelatorio
+{
+    public override double CalcularSalario()
+    {
+        return SalarioBase;
+    }
+
+    public void ExibirRelatorio()
+    {
+        Console.WriteLine($"Estagiário: {Nome} | Salário: {CalcularSalario()}");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Gerente g = new Gerente
+        {
+            Nome = "Carlos",
+            SalarioBase = 5000
+        };
+
+        Desenvolvedor d = new Desenvolvedor
+        {
+            Nome = "Ana",
+            SalarioBase = 4000
+        };
+
+        Estagiario e = new Estagiario
+        {
+            Nome = "Lucas",
+            SalarioBase = 1500
+        };
+
+        g.ExibirRelatorio();
+        d.ExibirRelatorio();
+        e.ExibirRelatorio();
+    }
+}
